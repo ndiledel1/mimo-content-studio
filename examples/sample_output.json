@@ -1,0 +1,179 @@
+{
+  "topic": "The Rise of AI-Powered Healthcare",
+  "content_type": "video_script",
+  "research": {
+    "topic": "The Rise of AI-Powered Healthcare",
+    "subtopics": [
+      "AI diagnostics and imaging",
+      "Drug discovery with machine learning",
+      "Remote patient monitoring",
+      "Ethical considerations in medical AI",
+      "Regulatory landscape for AI in healthcare"
+    ],
+    "key_facts": [
+      "AI diagnostic tools can detect certain cancers with 94% accuracy",
+      "Global AI in healthcare market projected to reach $187.95 billion by 2030",
+      "FDA has approved over 500 AI/ML-enabled medical devices as of 2025",
+      "AI-driven drug discovery can reduce development timelines from 10-15 years to 3-5 years",
+      "Remote patient monitoring using AI has reduced hospital readmissions by up to 38%"
+    ],
+    "trends": [
+      "Multimodal AI models combining imaging, genomics, and clinical data",
+      "Foundation models fine-tuned on medical literature",
+      "Edge AI for real-time diagnostics in low-resource settings",
+      "Federated learning for privacy-preserving medical AI training"
+    ],
+    "sources": [
+      "https://www.nature.com/articles/s41591-024-healthcare-ai",
+      "https://www.who.int/publications/ai-health-ethics-2025",
+      "https://www.fda.gov/medical-devices/ai-ml-enabled-devices"
+    ],
+    "summary": "AI is rapidly transforming healthcare across diagnostics, drug discovery, and patient care.",
+    "confidence_score": 0.87
+  },
+  "script": {
+    "title": "AI in Healthcare: The Silent Revolution Saving Millions of Lives",
+    "hook": "What if a computer could spot a tumor that three expert radiologists missed? In 2025, this isn't science fiction — it's Tuesday at hospitals worldwide.",
+    "sections": [
+      {
+        "title": "The Diagnostic Breakthrough",
+        "content": "AI diagnostic tools have achieved something remarkable: detecting certain cancers with 94% accuracy, sometimes outperforming the very specialists who trained them.",
+        "duration_seconds": 90,
+        "visual_suggestions": [
+          "Side-by-side comparison of AI vs human diagnostic accuracy chart",
+          "Animation showing AI analyzing a medical scan in real-time"
+        ]
+      },
+      {
+        "title": "Drug Discovery at Warp Speed",
+        "content": "Traditional drug discovery takes 10-15 years and costs billions. AI is compressing that timeline to 3-5 years.",
+        "duration_seconds": 80,
+        "visual_suggestions": [
+          "Timeline comparison: traditional vs AI-assisted drug discovery",
+          "3D protein structure visualization"
+        ]
+      },
+      {
+        "title": "Your Doctor in Your Pocket",
+        "content": "Remote patient monitoring powered by AI has reduced hospital readmissions by up to 38%.",
+        "duration_seconds": 70,
+        "visual_suggestions": [
+          "Smartwatch displaying health metrics with AI alert notification"
+        ]
+      },
+      {
+        "title": "The Ethics Tightrope",
+        "content": "With great power comes great responsibility — and medical AI raises serious questions around bias, privacy, and liability.",
+        "duration_seconds": 75,
+        "visual_suggestions": [
+          "Balance scale graphic: innovation vs regulation"
+        ]
+      }
+    ],
+    "conclusion": "AI in healthcare isn't coming — it's already here, and it's saving lives every day.",
+    "call_to_action": "Share this with someone who needs to hear it. Subscribe for more deep dives.",
+    "estimated_duration_seconds": 315,
+    "word_count": 487,
+    "tone": "educational",
+    "content_type": "video_script"
+  },
+  "visuals": [
+    {
+      "asset_type": "image",
+      "description": "Side-by-side comparison of AI vs human diagnostic accuracy chart",
+      "suggested_use": "Overlay graphic during diagnostics section",
+      "quality_score": 0.92,
+      "alt_text": "Bar chart comparing AI and radiologist cancer detection accuracy rates",
+      "tags": ["chart", "diagnostics", "comparison"]
+    },
+    {
+      "asset_type": "image",
+      "description": "3D protein structure visualization (AlphaFold-style)",
+      "suggested_use": "Background visual during drug discovery segment",
+      "quality_score": 0.88,
+      "alt_text": "3D rendered protein molecule structure in blue and green",
+      "tags": ["protein", "molecular", "science"]
+    },
+    {
+      "asset_type": "image",
+      "description": "Smartwatch displaying health metrics with AI alert notification",
+      "suggested_use": "Hero image for remote monitoring section",
+      "quality_score": 0.85,
+      "alt_text": "Wearable smartwatch showing heart rate, blood oxygen, and AI health alert",
+      "tags": ["wearable", "health", "monitoring"]
+    }
+  ],
+  "voice_outputs": [
+    {
+      "audio_path": "./output/ai_healthcare_voiceover.mp3",
+      "duration_seconds": 312.5,
+      "transcript": "What if a computer could spot a tumor that three expert radiologists missed?...",
+      "voice_config": {
+        "voice_name": "narrator_educational",
+        "model": "mimo-v2.5-tts",
+        "speed": 1.0,
+        "pitch": 1.0,
+        "emotion": "confident",
+        "language": "en"
+      },
+      "file_size_bytes": 4988928
+    }
+  ],
+  "seo": {
+    "title": "AI in Healthcare 2025: How Artificial Intelligence is Saving Lives | Complete Guide",
+    "meta_description": "Discover how AI is transforming healthcare — from 94% accurate cancer detection to AI-powered drug discovery. A complete guide to medical AI in 2025.",
+    "keywords": [
+      "AI in healthcare",
+      "medical AI",
+      "AI diagnostics",
+      "AI drug discovery",
+      "healthcare technology",
+      "remote patient monitoring",
+      "AI medical devices"
+    ],
+    "tags": [
+      "artificial intelligence",
+      "healthcare",
+      "medical technology",
+      "health tech",
+      "AI ethics"
+    ],
+    "hashtags": [
+      "#AIinHealthcare",
+      "#MedicalAI",
+      "#HealthTech",
+      "#FutureOfMedicine",
+      "#AI2025"
+    ],
+    "readability_score": 0.82,
+    "seo_score": 0.91,
+    "suggestions": [
+      "Add more internal links to related healthcare technology content",
+      "Include a FAQ section targeting 'How accurate is AI in diagnosing cancer?'",
+      "Consider adding chapter timestamps for YouTube description"
+    ]
+  },
+  "quality": {
+    "overall_score": 0.89,
+    "accuracy_score": 0.92,
+    "engagement_score": 0.87,
+    "clarity_score": 0.90,
+    "originality_score": 0.85,
+    "feedback": [
+      "Strong hook that immediately establishes relevance and intrigue",
+      "Good balance of data-driven claims and narrative flow",
+      "Ethics section adds credibility and nuanced perspective",
+      "CTA is effective but could be more specific (e.g., 'comment your experience')"
+    ],
+    "suggestions": [
+      "Consider adding a real-world patient success story for emotional resonance",
+      "The drug discovery section could mention a specific AI-discovered drug in trials",
+      "Add chapter markers for the YouTube description"
+    ],
+    "approved": true
+  },
+  "created_at": "2026-05-27T09:48:00.000Z",
+  "total_tokens_used": 21547,
+  "total_api_calls": 8,
+  "total_cost_usd": 0.0431
+}

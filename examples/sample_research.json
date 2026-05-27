@@ -1,0 +1,33 @@
+{
+  "topic": "The Rise of AI-Powered Healthcare",
+  "subtopics": [
+    "AI diagnostics and imaging",
+    "Drug discovery with machine learning",
+    "Remote patient monitoring",
+    "Ethical considerations in medical AI",
+    "Regulatory landscape for AI in healthcare"
+  ],
+  "key_facts": [
+    "AI diagnostic tools can detect certain cancers with 94% accuracy, surpassing human radiologists in some studies",
+    "The global AI in healthcare market is projected to reach $187.95 billion by 2030",
+    "FDA has approved over 500 AI/ML-enabled medical devices as of 2025",
+    "AI-driven drug discovery can reduce development timelines from 10-15 years to 3-5 years",
+    "Remote patient monitoring using AI has reduced hospital readmissions by up to 38%"
+  ],
+  "trends": [
+    "Multimodal AI models combining imaging, genomics, and clinical data",
+    "Foundation models fine-tuned on medical literature (Med-PaLM, BioGPT)",
+    "Edge AI for real-time diagnostics in low-resource settings",
+    "Federated learning for privacy-preserving medical AI training",
+    "AI-assisted surgical planning and robotic surgery guidance"
+  ],
+  "sources": [
+    "https://www.nature.com/articles/s41591-024-healthcare-ai",
+    "https://www.who.int/publications/ai-health-ethics-2025",
+    "https://www.fda.gov/medical-devices/ai-ml-enabled-devices",
+    "https://www.mckinsey.com/ai-healthcare-report-2025",
+    "https://www.statista.com/ai-healthcare-market-size"
+  ],
+  "summary": "AI is rapidly transforming healthcare across diagnostics, drug discovery, and patient care. With over 500 FDA-approved AI medical devices and a market projected at $188B by 2030, the technology is moving from research to clinical deployment. Key challenges remain in regulation, ethics, and equitable access.",
+  "confidence_score": 0.87
+}
